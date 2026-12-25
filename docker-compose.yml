@@ -1,0 +1,34 @@
+# RAASTA PostgreSQL (optional).
+#
+# SQLite is the zero-setup default for the demo. To use PostgreSQL instead:
+#   1. Start the database:
+#        docker compose up -d
+#   2. In backend/.env set:
+#        DATABASE_URL=postgresql+psycopg://raasta:raasta_demo_password@127.0.0.1:5432/raasta
+#   3. Restart the backend. SQLAlchemy creates the tables and seeds the
+#      regulatory source register and rules on startup.
+#
+# Credentials below are local development placeholders only. Change them
+# before using this file anywhere other than your own machine.
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: raasta-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: raasta
+      POSTGRES_USER: raasta
+      POSTGRES_PASSWORD: raasta_demo_password
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - raasta_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U raasta -d raasta"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  raasta_pgdata:

@@ -1,0 +1,85 @@
+{
+  "route_code": "MSEDCL_EVCS_NEW_CONNECTION",
+  "note": "Official MSEDCL EVCS checklist mapped to four requirement codes. D-1 is a BEFORE_CONNECTION_RELEASE requirement and is not a drafting precondition.",
+  "documents": [
+    {
+      "code": "OCCUPANCY_PROOF",
+      "title": "Occupancy / ownership proof",
+      "short_title": "Occupancy proof",
+      "stage": "APPLICATION",
+      "stage_label": "Application document",
+      "required_for_application": true,
+      "required_for_release": true,
+      "accepted_examples": [
+        "Form 8",
+        "Form 7/12",
+        "Tax document",
+        "Lease issued by the local competent authority"
+      ],
+      "description": "Proof of occupancy or ownership of the premises. The official checklist lists Form 8, Form 7/12, a tax document, or a lease issued by the local competent authority.",
+      "help": "A lease is one accepted example. RAASTA can read it and extract fields, but it does not certify that the lease is legally valid or issued by the competent authority.",
+      "source_id": "SRC-MSEDCL-EVCS-DOCS",
+      "question": "Please upload one occupancy or ownership proof: Form 8, Form 7/12, a tax document, or a lease issued by the local competent authority.",
+      "official_url": "https://wss.mahadiscom.in/wss/images/EVCS_required_documents-converted.pdf",
+      "sort_order": 1
+    },
+    {
+      "code": "IDENTITY_PROOF",
+      "title": "Identity proof (any one accepted option)",
+      "short_title": "Identity proof",
+      "stage": "APPLICATION",
+      "stage_label": "Application document",
+      "required_for_application": true,
+      "required_for_release": true,
+      "accepted_examples": [
+        "Collector / Government-authorised photo ID",
+        "Aadhaar",
+        "PAN",
+        "Driving licence",
+        "Passport"
+      ],
+      "description": "Any one of the identity proofs listed by MSEDCL: Collector/Government-authorised photo ID, Aadhaar, PAN, driving licence or passport.",
+      "help": "For the demo, upload a synthetic sample. Never upload a real identity document unless you are ready to store it locally.",
+      "source_id": "SRC-MSEDCL-EVCS-DOCS",
+      "question": "Please upload any one accepted identity proof: Collector or Government-authorised photo ID, Aadhaar, PAN, driving licence or passport.",
+      "official_url": "https://wss.mahadiscom.in/wss/images/EVCS_required_documents-converted.pdf",
+      "sort_order": 2
+    },
+    {
+      "code": "D1_TEST_REPORT",
+      "title": "D-1 test report",
+      "short_title": "D-1 test report",
+      "stage": "BEFORE_CONNECTION_RELEASE",
+      "stage_label": "Before connection release",
+      "required_for_application": false,
+      "required_for_release": true,
+      "accepted_examples": [
+        "D-1 form test report of the consumer's premises from a Government-authorised contractor"
+      ],
+      "description": "Test of the consumer's premises from a Government-authorised contractor. The official checklist says it must be submitted before release of the connection.",
+      "help": "This is not shown as a precondition for drafting the application. It is needed before release of the connection according to the official checklist. Confirm timing with MSEDCL.",
+      "source_id": "SRC-MSEDCL-EVCS-DOCS",
+      "question": "The D-1 test report from a Government-authorised contractor is listed as required before release of the connection. Do you already have it?",
+      "official_url": "https://wss.mahadiscom.in/wss/images/EVCS_required_documents-converted.pdf",
+      "sort_order": 3
+    },
+    {
+      "code": "UNDERTAKING",
+      "title": "Undertaking on Rs 200 stamp paper",
+      "short_title": "Undertaking",
+      "stage": "APPLICATION",
+      "stage_label": "Application document",
+      "required_for_application": true,
+      "required_for_release": true,
+      "accepted_examples": [
+        "Undertaking on Rs 200 stamp paper for using the electricity supply only for EV charging"
+      ],
+      "description": "Undertaking on Rs 200 stamp paper for using the electricity supply only for EV charging, as described in the MSEDCL checklist.",
+      "help": "The checklist also refers to consequences under sections 126 and 135 of the Electricity Act 2003 for misuse. RAASTA does not add any other mandatory documents without an official source.",
+      "source_id": "SRC-MSEDCL-EVCS-DOCS",
+      "question": "Please prepare the undertaking on Rs 200 stamp paper for using the electricity supply only for EV charging, and confirm the stamp paper requirement with MSEDCL.",
+      "official_url": "https://wss.mahadiscom.in/wss/images/EVCS_required_documents-converted.pdf",
+      "sort_order": 4
+    }
+  ]
+}

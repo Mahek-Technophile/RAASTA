@@ -1,0 +1,19 @@
+# RAASTA backend dependencies (tested with Python 3.14 on Windows 11)
+fastapi>=0.116,<1.0
+uvicorn[standard]>=0.35,<1.0
+sqlalchemy>=2.0,<3.0
+pydantic>=2.11,<3.0
+pydantic-settings>=2.8,<3.0
+python-multipart>=0.0.20,<1.0
+email-validator>=2.2,<3.0
+httpx>=0.28,<1.0
+pymupdf>=1.26,<2.0
+reportlab>=4.4,<5.0
+pillow>=11.0,<13.0
+pytesseract>=0.3.13,<1.0
+rapidocr-onnxruntime>=1.4,<2.0
+psycopg[binary]>=3.2,<4.0
+
+# Test dependencies
+pytest>=8.3,<10.0
+pytest-asyncio>=0.25,<2.0

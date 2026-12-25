@@ -1,0 +1,127 @@
+{
+  "synthetic": true,
+  "notice": "Synthetic demonstration data only. VoltForge ChargePoint Pvt. Ltd. is a fictional business. No real address, consumer number, load, contract demand, GST, PAN, Aadhaar, contact detail, lease or application ID is invented.",
+  "business": {
+    "name": "VoltForge ChargePoint Pvt. Ltd.",
+    "business_type": "Public EV charging station operator (MSME)",
+    "entity_type": "Private Limited Company",
+    "description": "Synthetic demonstration business. VoltForge ChargePoint Pvt. Ltd. plans to establish a public EV charging station on a leased commercial plot in Pune, Maharashtra, with four charging points using a combination of CCS DC fast charging and Type-2 AC charging."
+  },
+  "seeded_fields": {
+    "is_establishing_ev_station": true,
+    "station_facility_type": "public",
+    "new_dedicated_connection_required": true,
+    "existing_connection_notes": "Synthetic scenario: no dedicated EV charging connection exists. The general site connection status is not specified; confirm in a real case.",
+    "proposed_charger_count": 4,
+    "charger_configuration_note": "Synthetic scenario: four charging points combining CCS DC fast charging and Type-2 AC charging. The per-type split is not given and is marked TO_BE_CONFIRMED until the user enters it.",
+    "district": "Pune",
+    "state": "Maharashtra",
+    "occupancy_type": "leased",
+    "ownership_details": "Public Charging Station",
+    "occupancy_notes": "Synthetic scenario: leased commercial plot. No exact address, consumer number, contact detail, load, contract demand or tax identifier is invented.",
+    "jurisdiction_confirmed": true,
+    "jurisdiction_notes": "Synthetic demo assumption: the fictional exact site is treated as inside MSEDCL's licensed distribution area. In a real case, confirm this from a recent bill or the nearest MSEDCL office. RAASTA does not infer jurisdiction from the city name."
+  },
+  "left_blank_as_TO_BE_CONFIRMED": [
+    "first_name",
+    "last_name",
+    "consumer_full_name",
+    "email",
+    "mobile",
+    "application_date",
+    "aadhaar_number",
+    "gst_number",
+    "consumer_category",
+    "supply_type",
+    "requested_load",
+    "load_unit",
+    "contract_demand",
+    "contract_demand_unit",
+    "nearest_consumer_number",
+    "plot_flat_survey_house_building",
+    "society_name",
+    "street_landmark",
+    "taluka",
+    "village",
+    "pincode",
+    "highway_milestone",
+    "operation_timings_hours",
+    "operation_timings_minutes",
+    "mode_of_payment",
+    "advance_booking_available",
+    "manned_unmanned",
+    "chargers",
+    "vehicle_types",
+    "multiparty_secondary_consumers",
+    "payment_option",
+    "declaration_accepted"
+  ],
+  "manual_demo_values": {
+    "note": "These values are synthetic test entries used by the 'Fill synthetic demo values' button. They are not real data and must be confirmed by a qualified professional in a real case.",
+    "salutation": "M/S",
+    "first_name": "Synthetic",
+    "last_name": "Applicant",
+    "consumer_full_name": "VoltForge ChargePoint Pvt. Ltd.",
+    "email": "demo@example.invalid",
+    "mobile": "9000000001",
+    "application_date": "2026-12-24",
+    "consumer_category": "1-LT-SUPPLY",
+    "supply_type": "THREE-THREE PHASE",
+    "requested_load": 60,
+    "load_unit": "KW",
+    "contract_demand": 75,
+    "contract_demand_unit": "KVA",
+    "nearest_consumer_number": "SYNTHETIC-NEAREST-0001",
+    "plot_flat_survey_house_building": "Plot No. TEST-01 (Synthetic)",
+    "society_name": "Not applicable",
+    "street_landmark": "Synthetic Test Road",
+    "taluka": "Pune City",
+    "village": "Synthetic Ward",
+    "pincode": "411001",
+    "highway_milestone": "Not applicable",
+    "operation_timings_hours": 24,
+    "operation_timings_minutes": 0,
+    "mode_of_payment": "UPI",
+    "advance_booking_available": true,
+    "manned_unmanned": "Manual + Automatic",
+    "vehicle_types": [
+      "2-Wheeler",
+      "4-Wheeler"
+    ],
+    "multiparty_secondary_consumers": false,
+    "payment_option": "Only Processing Fees",
+    "chargers": [
+      {
+        "charger_type": "Combined Charging System CCS",
+        "quantity": 2
+      },
+      {
+        "charger_type": "Type-2 AC",
+        "quantity": 2
+      }
+    ],
+    "declaration_place": "Pune"
+  },
+  "sample_documents": [
+    {
+      "filename": "synthetic_lease_sample.pdf",
+      "requirement_code": "OCCUPANCY_PROOF",
+      "label": "Lease / occupancy proof sample"
+    },
+    {
+      "filename": "synthetic_identity_proof_sample.pdf",
+      "requirement_code": "IDENTITY_PROOF",
+      "label": "Identity proof sample"
+    },
+    {
+      "filename": "synthetic_undertaking_sample.pdf",
+      "requirement_code": "UNDERTAKING",
+      "label": "Undertaking sample"
+    },
+    {
+      "filename": "synthetic_d1_test_report_sample.pdf",
+      "requirement_code": "D1_TEST_REPORT",
+      "label": "D-1 test report sample (only when include_d1=true)"
+    }
+  ]
+}

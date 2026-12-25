@@ -1,0 +1,190 @@
+@import "@fontsource-variable/manrope/index.css";
+@import "@fontsource-variable/fraunces/index.css";
+@import "@fontsource-variable/fraunces/wght-italic.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-sand-50 font-sans text-ink-900 antialiased;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    @apply bg-teal-200 text-ink-950;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid #12968b;
+    outline-offset: 2px;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    opacity: 0.65;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: "Fraunces Variable", "Fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 40, "WONK" 1, "opsz" 72;
+    letter-spacing: -0.02em;
+  }
+
+  .card {
+    @apply rounded-3xl border border-ink-200/70 bg-white shadow-card;
+  }
+
+  .card-soft {
+    @apply rounded-2xl border border-ink-200/60 bg-sand-50/70;
+  }
+
+  .label {
+    @apply mb-1.5 flex items-center gap-1.5 text-[13px] font-semibold text-ink-800;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-ink-200 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 shadow-insetline transition focus:border-teal-500 focus:outline-none focus:ring-4 focus:ring-teal-500/10 disabled:cursor-not-allowed disabled:bg-ink-50 disabled:text-ink-500;
+  }
+
+  .input-error {
+    @apply border-rose-500 focus:border-rose-500 focus:ring-rose-500/10;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-500/25 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-ink-950 text-sand-50 shadow-lg shadow-ink-950/15 hover:bg-ink-800 active:scale-[0.99];
+  }
+
+  .btn-teal {
+    @apply btn bg-teal-600 text-white shadow-lg shadow-teal-600/20 hover:bg-teal-700 active:scale-[0.99];
+  }
+
+  .btn-secondary {
+    @apply btn border border-ink-200 bg-white text-ink-800 shadow-sm hover:border-ink-300 hover:bg-ink-50 active:scale-[0.99];
+  }
+
+  .btn-ghost {
+    @apply btn text-ink-700 hover:bg-ink-100/70;
+  }
+
+  .btn-warn {
+    @apply btn border border-saffron-300 bg-saffron-100 text-saffron-700 hover:bg-saffron-200;
+  }
+
+  .btn-danger {
+    @apply btn border border-rose-500/25 bg-rose-50 text-rose-600 hover:bg-rose-100;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold tracking-wide;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.18em] text-teal-700;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-semibold text-ink-950 sm:text-3xl;
+  }
+
+  .prose-copy p {
+    @apply text-[15px] leading-relaxed text-ink-600;
+  }
+
+  .paper-grid {
+    background-image:
+      linear-gradient(rgba(14, 34, 56, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(14, 34, 56, 0.035) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .dot-road {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.2px, transparent 1.2px);
+    background-size: 18px 18px;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-xl bg-ink-100;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(93, 125, 150, 0.45) transparent;
+  }
+
+  .scroll-thin::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background: rgba(93, 125, 150, 0.4);
+    border-radius: 999px;
+  }
+}
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-area {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-full {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
