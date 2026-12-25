@@ -80,7 +80,7 @@ $ExcludePatterns = @(
 $Zip = [System.IO.Compression.ZipFile]::Open($OutputPath, [System.IO.Compression.ZipArchiveMode]::Create)
 $Count = 0
 try {
-    $Files = Get-ChildItem -LiteralPath $ProjectDir -Recurse -File
+    $Files = Get-ChildItem -LiteralPath $ProjectDir -Recurse -File -ErrorAction SilentlyContinue
     foreach ($File in $Files) {
         $Relative = $File.FullName.Substring($ProjectDir.Length + 1).Replace('\', '/')
         $Skip = $false
